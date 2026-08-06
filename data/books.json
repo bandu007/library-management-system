@@ -1,0 +1,29 @@
+{
+  "books":[
+    
+    {
+    "id": 1,
+    "name": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "genre": "Fantasy",
+    "price": 14.99,
+    "publisher": "George Allen & Unwin"
+  },
+  {
+    "id": 2,
+    "name": "The Land Before Time",
+    "author": "Jenny Koralek",
+    "genre": "Children's Fiction",
+    "price": 9.99,
+    "publisher": "Golden Books"
+  },
+  {
+    "id": 3,
+    "name": "Harry Potter and the Philosopher's Stone",
+    "author": "J.K. Rowling",
+    "genre": "Fantasy",
+    "price": 16.99,
+    "publisher": "Bloomsbury Publishing"
+  }
+]
+}
