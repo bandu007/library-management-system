@@ -2,7 +2,7 @@
   "books":[
     
     {
-    "id": 1,
+    "id": "1",
     "name": "The Hobbit",
     "author": "J.R.R. Tolkien",
     "genre": "Fantasy",
@@ -10,7 +10,7 @@
     "publisher": "George Allen & Unwin"
   },
   {
-    "id": 2,
+    "id": "2",
     "name": "The Land Before Time",
     "author": "Jenny Koralek",
     "genre": "Children's Fiction",
@@ -18,7 +18,7 @@
     "publisher": "Golden Books"
   },
   {
-    "id": 3,
+    "id": "3",
     "name": "Harry Potter and the Philosopher's Stone",
     "author": "J.K. Rowling",
     "genre": "Fantasy",
